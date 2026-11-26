@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="294" viewBox="0 0 540 294" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/></marker></defs>
+<rect x="0" y="0" width="540" height="294" fill="#FFFFFF"/>
+<polyline points="200.0,10.0 200.0,58.0" fill="none" stroke="#1F2937" stroke-width="1.7" marker-end="url(#ah)"/>
+<text x="212.0" y="26.0" text-anchor="start" font-size="12.5" fill="#374151">진입 시 A = 0</text>
+<rect x="135.0" y="58.0" width="130" height="44" fill="#DCEBFF" stroke="#1F2937" stroke-width="1.8"/>
+<text x="141.0" y="73.0" font-size="13" font-style="italic" font-weight="bold" fill="#1F2937">S_1</text>
+<text x="200.0" y="91.0" text-anchor="middle" font-size="13.5" fill="#1F2937">A ← A + 1</text>
+<polyline points="200.0,102.0 200.0,130.0" fill="none" stroke="#1F2937" stroke-width="1.7" marker-end="url(#ah)"/>
+<polygon points="200,130.0 246.0,153.0 200,176.0 154.0,153.0" fill="#F4F9FF" stroke="#1F2937" stroke-width="1.8"/>
+<text x="200.0" y="158.0" text-anchor="middle" font-size="13.5" font-style="italic" fill="#1F2937">A = 3</text>
+<polyline points="246.0,153.0 350.0,153.0 350.0,40.0 200.0,40.0" fill="none" stroke="#1F2937" stroke-width="1.7"/>
+<circle cx="200.0" cy="40.0" r="3" fill="#1F2937"/>
+<text x="258.0" y="147.0" text-anchor="middle" font-size="12.5" fill="#374151">0</text>
+<text x="211.0" y="192.0" text-anchor="middle" font-size="12.5" fill="#374151">1</text>
+<polyline points="200.0,176.0 200.0,214.0" fill="none" stroke="#1F2937" stroke-width="1.7" marker-end="url(#ah)"/>
+<rect x="135.0" y="214.0" width="130" height="44" fill="#DCEBFF" stroke="#1F2937" stroke-width="1.8"/>
+<text x="141.0" y="229.0" font-size="13" font-style="italic" font-weight="bold" fill="#1F2937">S_2</text>
+<text x="10" y="286" font-size="12.5" fill="#4B5563">상태 박스의 연산(A ← A + 1)과 판단(A = 3)은 같은 클럭 — 판단은 에지 직전의 A를 본다</text>
+</svg>
