@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="476" viewBox="0 0 600 476" font-family="Malgun Gothic, 'Noto Sans KR', sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/></marker><marker id="ahc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0392B"/></marker></defs>
+<rect x="0" y="0" width="600" height="476" fill="#FFFFFF"/>
+<g transform="translate(0,0)">
+<path d="M109.3,131.2 C38.2,69.2 221.8,69.2 150.7,131.2" fill="none" stroke="#1F2937" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M174.0,170.0 L415.0,170.0" fill="none" stroke="#1F2937" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M439.3,131.2 C368.2,69.2 551.8,69.2 480.7,131.2" fill="none" stroke="#1F2937" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M433.6,205.2 L322.0,354.0" fill="none" stroke="#1F2937" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M268.6,354.8 L157.0,206.0" fill="none" stroke="#1F2937" stroke-width="1.8" marker-end="url(#ah)"/>
+<circle cx="130" cy="170" r="44" fill="#FFFFFF" stroke="#1F2937" stroke-width="2"/>
+<text x="130" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#1F2937">S_G</text>
+<text x="130" y="185" text-anchor="middle" font-size="12" fill="#1F5FBF">G=1</text>
+<circle cx="460" cy="170" r="44" fill="#FFFFFF" stroke="#1F2937" stroke-width="2"/>
+<text x="460" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#1F2937">S_Y</text>
+<text x="460" y="185" text-anchor="middle" font-size="12" fill="#1F5FBF">Y=1, Incr_C</text>
+<circle cx="295" cy="390" r="44" fill="#FFFFFF" stroke="#1F2937" stroke-width="2"/>
+<text x="295" y="388" text-anchor="middle" font-size="16" font-weight="bold" fill="#1F2937">S_R</text>
+<text x="295" y="405" text-anchor="middle" font-size="12" fill="#1F5FBF">R=1</text>
+<rect x="109.6" y="36.7" width="40.8" height="19" rx="3" fill="#FFFFFF" opacity="0.92"/>
+<text x="130.0" y="51.7" text-anchor="middle" font-size="14" fill="#1F2937">btn'</text>
+<rect x="245.7" y="144.0" width="98.2" height="19" rx="3" fill="#FFFFFF" opacity="0.92"/>
+<text x="294.8" y="159.0" text-anchor="middle" font-size="14" fill="#1F2937">btn / Clr_C</text>
+<rect x="443.7" y="36.7" width="32.6" height="19" rx="3" fill="#FFFFFF" opacity="0.92"/>
+<text x="460.0" y="51.7" text-anchor="middle" font-size="14" fill="#1F2937">C2'</text>
+<rect x="378.2" y="279.4" width="24.4" height="19" rx="3" fill="#FFFFFF" opacity="0.92"/>
+<text x="390.4" y="294.4" text-anchor="middle" font-size="14" fill="#1F2937">C2</text>
+</g>
+<text x="10" y="468" font-size="12.5" fill="#4B5563">C2 = 「C = 2」 비교 결과(상태 신호) · Clr_C = S_G · btn(Mealy) · Incr_C = S_Y(Moore)</text>
+</svg>

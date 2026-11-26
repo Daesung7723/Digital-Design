@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="988" height="362" viewBox="0 0 988 362" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#9AA3B2" stroke-width="2"/></pattern></defs>
+<rect x="0" y="0" width="988" height="362" fill="#FFFFFF"/>
+<rect x="584.0" y="174" width="76.0" height="42" fill="#FFC9C9" opacity="0.7" rx="3"/>
+<line x1="204.0" y1="28" x2="204.0" y2="310" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="280.0" y1="28" x2="280.0" y2="310" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="356.0" y1="28" x2="356.0" y2="310" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="432.0" y1="28" x2="432.0" y2="310" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="508.0" y1="28" x2="508.0" y2="310" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="584.0" y1="28" x2="584.0" y2="310" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="660.0" y1="28" x2="660.0" y2="310" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="736.0" y1="28" x2="736.0" y2="310" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="812.0" y1="28" x2="812.0" y2="310" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="888.0" y1="28" x2="888.0" y2="310" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="118" y="61.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">CLK</text>
+<line x1="128.0" y1="68" x2="204.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="204.0" y1="68" x2="204.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="204.0" y1="44" x2="242.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="242.0" y1="44" x2="242.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="242.0" y1="68" x2="280.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="280.0" y1="68" x2="280.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="280.0" y1="44" x2="318.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="318.0" y1="44" x2="318.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="318.0" y1="68" x2="356.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="356.0" y1="68" x2="356.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="356.0" y1="44" x2="394.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="394.0" y1="44" x2="394.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="394.0" y1="68" x2="432.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="432.0" y1="68" x2="432.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="432.0" y1="44" x2="470.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="470.0" y1="44" x2="470.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="470.0" y1="68" x2="508.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="508.0" y1="68" x2="508.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="508.0" y1="44" x2="546.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="546.0" y1="44" x2="546.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="546.0" y1="68" x2="584.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="584.0" y1="68" x2="584.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="584.0" y1="44" x2="622.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="622.0" y1="44" x2="622.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="622.0" y1="68" x2="660.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="660.0" y1="68" x2="660.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="660.0" y1="44" x2="698.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="698.0" y1="44" x2="698.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="698.0" y1="68" x2="736.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="736.0" y1="68" x2="736.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="736.0" y1="44" x2="774.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="774.0" y1="44" x2="774.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="774.0" y1="68" x2="812.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="812.0" y1="68" x2="812.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="812.0" y1="44" x2="850.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="850.0" y1="44" x2="850.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="850.0" y1="68" x2="888.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="888.0" y1="68" x2="888.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="888.0" y1="44" x2="926.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="926.0" y1="44" x2="926.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="926.0" y1="68" x2="964.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="128" y1="80.0" x2="964" y2="80.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="118" y="107.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">상태(정상)</text>
+<path d="M128.0,102.0 L132.0,90 L200.0,90 L204.0,102.0 L200.0,114 L132.0,114 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="166.0" y="106.5" font-size="12.5" text-anchor="middle" fill="#111111">idle</text>
+<path d="M204.0,102.0 L208.0,90 L276.0,90 L280.0,102.0 L276.0,114 L208.0,114 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="242.0" y="106.5" font-size="12.5" text-anchor="middle" fill="#111111">S_1</text>
+<path d="M280.0,102.0 L284.0,90 L352.0,90 L356.0,102.0 L352.0,114 L284.0,114 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="318.0" y="106.5" font-size="12.5" text-anchor="middle" fill="#111111">S_2</text>
+<path d="M356.0,102.0 L360.0,90 L428.0,90 L432.0,102.0 L428.0,114 L360.0,114 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="394.0" y="106.5" font-size="12.5" text-anchor="middle" fill="#111111">S_3</text>
+<path d="M432.0,102.0 L436.0,90 L504.0,90 L508.0,102.0 L504.0,114 L436.0,114 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="470.0" y="106.5" font-size="12.5" text-anchor="middle" fill="#111111">S_2</text>
+<path d="M508.0,102.0 L512.0,90 L580.0,90 L584.0,102.0 L580.0,114 L512.0,114 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="546.0" y="106.5" font-size="12.5" text-anchor="middle" fill="#111111">S_3</text>
+<path d="M584.0,102.0 L588.0,90 L656.0,90 L660.0,102.0 L656.0,114 L588.0,114 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="622.0" y="106.5" font-size="12.5" text-anchor="middle" fill="#111111">S_1</text>
+<path d="M660.0,102.0 L664.0,90 L732.0,90 L736.0,102.0 L732.0,114 L664.0,114 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="698.0" y="106.5" font-size="12.5" text-anchor="middle" fill="#111111">S_2</text>
+<path d="M736.0,102.0 L740.0,90 L808.0,90 L812.0,102.0 L808.0,114 L740.0,114 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="774.0" y="106.5" font-size="12.5" text-anchor="middle" fill="#111111">S_3</text>
+<path d="M812.0,102.0 L816.0,90 L884.0,90 L888.0,102.0 L884.0,114 L816.0,114 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="850.0" y="106.5" font-size="12.5" text-anchor="middle" fill="#111111">S_1</text>
+<path d="M888.0,102.0 L892.0,90 L960.0,90 L964.0,102.0 L960.0,114 L892.0,114 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="926.0" y="106.5" font-size="12.5" text-anchor="middle" fill="#111111">idle</text>
+<line x1="128" y1="126.0" x2="964" y2="126.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="118" y="153.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">R2(정상)</text>
+<path d="M128.0,148.0 L132.0,136 L200.0,136 L204.0,148.0 L200.0,160 L132.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="166.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">—</text>
+<path d="M204.0,148.0 L208.0,136 L276.0,136 L280.0,148.0 L276.0,160 L208.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="242.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">1111</text>
+<path d="M280.0,148.0 L284.0,136 L656.0,136 L660.0,148.0 L656.0,160 L284.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="470.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">0000</text>
+<path d="M660.0,148.0 L664.0,136 L884.0,136 L888.0,148.0 L884.0,160 L664.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="774.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">0001</text>
+<path d="M888.0,148.0 L892.0,136 L960.0,136 L964.0,148.0 L960.0,160 L892.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="926.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">0010</text>
+<line x1="128" y1="172.0" x2="964" y2="172.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="118" y="199.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">상태(학생 식)</text>
+<path d="M128.0,194.0 L132.0,182 L200.0,182 L204.0,194.0 L200.0,206 L132.0,206 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="166.0" y="198.5" font-size="12.5" text-anchor="middle" fill="#111111">idle</text>
+<path d="M204.0,194.0 L208.0,182 L276.0,182 L280.0,194.0 L276.0,206 L208.0,206 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="242.0" y="198.5" font-size="12.5" text-anchor="middle" fill="#111111">S_1</text>
+<path d="M280.0,194.0 L284.0,182 L352.0,182 L356.0,194.0 L352.0,206 L284.0,206 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="318.0" y="198.5" font-size="12.5" text-anchor="middle" fill="#111111">S_2</text>
+<path d="M356.0,194.0 L360.0,182 L428.0,182 L432.0,194.0 L428.0,206 L360.0,206 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="394.0" y="198.5" font-size="12.5" text-anchor="middle" fill="#111111">S_3</text>
+<path d="M432.0,194.0 L436.0,182 L504.0,182 L508.0,194.0 L504.0,206 L436.0,206 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="470.0" y="198.5" font-size="12.5" text-anchor="middle" fill="#111111">S_2</text>
+<path d="M508.0,194.0 L512.0,182 L580.0,182 L584.0,194.0 L580.0,206 L512.0,206 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="546.0" y="198.5" font-size="12.5" text-anchor="middle" fill="#111111">S_3</text>
+<path d="M584.0,194.0 L588.0,182 L960.0,182 L964.0,194.0 L960.0,206 L588.0,206 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="774.0" y="198.5" font-size="12.5" text-anchor="middle" fill="#111111">idle</text>
+<line x1="128" y1="218.0" x2="964" y2="218.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="118" y="245.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">R2(학생 식)</text>
+<path d="M128.0,240.0 L132.0,228 L200.0,228 L204.0,240.0 L200.0,252 L132.0,252 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="166.0" y="244.5" font-size="12.5" text-anchor="middle" fill="#111111">—</text>
+<path d="M204.0,240.0 L208.0,228 L276.0,228 L280.0,240.0 L276.0,252 L208.0,252 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="242.0" y="244.5" font-size="12.5" text-anchor="middle" fill="#111111">1111</text>
+<path d="M280.0,240.0 L284.0,228 L960.0,228 L964.0,240.0 L960.0,252 L284.0,252 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="622.0" y="244.5" font-size="12.5" text-anchor="middle" fill="#111111">0000</text>
+<line x1="128" y1="264.0" x2="964" y2="264.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="118" y="291.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">Ready(학생 식)</text>
+<line x1="128.0" y1="274" x2="204.0" y2="274" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="204.0" y1="274" x2="204.0" y2="298" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="204.0" y1="298" x2="584.0" y2="298" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="584.0" y1="298" x2="584.0" y2="274" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="584.0" y1="274" x2="964.0" y2="274" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="128" y1="310.0" x2="964" y2="310.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="166.0" y="328" font-size="12" text-anchor="middle" fill="#44506A">1</text>
+<text x="242.0" y="328" font-size="12" text-anchor="middle" fill="#44506A">2</text>
+<text x="318.0" y="328" font-size="12" text-anchor="middle" fill="#44506A">3</text>
+<text x="394.0" y="328" font-size="12" text-anchor="middle" fill="#44506A">4</text>
+<text x="470.0" y="328" font-size="12" text-anchor="middle" fill="#44506A">5</text>
+<text x="546.0" y="328" font-size="12" text-anchor="middle" fill="#44506A">6</text>
+<text x="622.0" y="328" font-size="12" text-anchor="middle" fill="#44506A">7</text>
+<text x="698.0" y="328" font-size="12" text-anchor="middle" fill="#44506A">8</text>
+<text x="774.0" y="328" font-size="12" text-anchor="middle" fill="#44506A">9</text>
+<text x="850.0" y="328" font-size="12" text-anchor="middle" fill="#44506A">10</text>
+<text x="926.0" y="328" font-size="12" text-anchor="middle" fill="#44506A">11</text>
+<text x="8" y="356" font-size="12" fill="#44506A">클럭 6(S_3 · E = 1) 뒤 학생 식은 S_1이 아니라 S_idle로 간다 — 1을 하나도 세지 않고 완료(R2 = 0000)</text>
+</svg>

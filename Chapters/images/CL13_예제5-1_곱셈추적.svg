@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="876" height="454" viewBox="0 0 876 454" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#9AA3B2" stroke-width="2"/></pattern></defs>
+<rect x="0" y="0" width="876" height="454" fill="#FFFFFF"/>
+<rect x="756.0" y="220" width="96.0" height="42" fill="#DCEBFF" opacity="0.7" rx="3"/>
+<rect x="756.0" y="266" width="96.0" height="42" fill="#DCEBFF" opacity="0.7" rx="3"/>
+<line x1="180.0" y1="28" x2="180.0" y2="402" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="276.0" y1="28" x2="276.0" y2="402" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="372.0" y1="28" x2="372.0" y2="402" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="468.0" y1="28" x2="468.0" y2="402" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="564.0" y1="28" x2="564.0" y2="402" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="660.0" y1="28" x2="660.0" y2="402" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="756.0" y1="28" x2="756.0" y2="402" stroke="#7A8BA6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="74" y="61.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">CLK</text>
+<line x1="84.0" y1="68" x2="180.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="180.0" y1="68" x2="180.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="180.0" y1="44" x2="228.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="228.0" y1="44" x2="228.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="228.0" y1="68" x2="276.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="276.0" y1="68" x2="276.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="276.0" y1="44" x2="324.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="324.0" y1="44" x2="324.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="324.0" y1="68" x2="372.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="372.0" y1="68" x2="372.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="372.0" y1="44" x2="420.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="420.0" y1="44" x2="420.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="420.0" y1="68" x2="468.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="468.0" y1="68" x2="468.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="468.0" y1="44" x2="516.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="516.0" y1="44" x2="516.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="516.0" y1="68" x2="564.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="564.0" y1="68" x2="564.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="564.0" y1="44" x2="612.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="612.0" y1="44" x2="612.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="612.0" y1="68" x2="660.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="660.0" y1="68" x2="660.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="660.0" y1="44" x2="708.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="708.0" y1="44" x2="708.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="708.0" y1="68" x2="756.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="756.0" y1="68" x2="756.0" y2="44" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="756.0" y1="44" x2="804.0" y2="44" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="804.0" y1="44" x2="804.0" y2="68" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="804.0" y1="68" x2="852.0" y2="68" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="84" y1="80.0" x2="852" y2="80.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="74" y="107.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">Start</text>
+<line x1="84.0" y1="114" x2="108.0" y2="114" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="108.0" y1="114" x2="108.0" y2="90" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="108.0" y1="90" x2="204.0" y2="90" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="204.0" y1="90" x2="204.0" y2="114" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="204.0" y1="114" x2="852.0" y2="114" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="84" y1="126.0" x2="852" y2="126.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="74" y="153.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">상태</text>
+<path d="M84.0,148.0 L88.0,136 L176.0,136 L180.0,148.0 L176.0,160 L88.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="132.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">idle</text>
+<path d="M180.0,148.0 L184.0,136 L272.0,136 L276.0,148.0 L272.0,160 L184.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="228.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">add</text>
+<path d="M276.0,148.0 L280.0,136 L368.0,136 L372.0,148.0 L368.0,160 L280.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="324.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">shift</text>
+<path d="M372.0,148.0 L376.0,136 L464.0,136 L468.0,148.0 L464.0,160 L376.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="420.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">add</text>
+<path d="M468.0,148.0 L472.0,136 L560.0,136 L564.0,148.0 L560.0,160 L472.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="516.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">shift</text>
+<path d="M564.0,148.0 L568.0,136 L656.0,136 L660.0,148.0 L656.0,160 L568.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="612.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">add</text>
+<path d="M660.0,148.0 L664.0,136 L752.0,136 L756.0,148.0 L752.0,160 L664.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="708.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">shift</text>
+<path d="M756.0,148.0 L760.0,136 L848.0,136 L852.0,148.0 L848.0,160 L760.0,160 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="804.0" y="152.5" font-size="12.5" text-anchor="middle" fill="#111111">idle</text>
+<line x1="84" y1="172.0" x2="852" y2="172.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="74" y="199.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">Add_regs</text>
+<line x1="84.0" y1="206" x2="180.0" y2="206" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="180.0" y1="206" x2="180.0" y2="182" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="180.0" y1="182" x2="276.0" y2="182" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="276.0" y1="182" x2="276.0" y2="206" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="276.0" y1="206" x2="372.0" y2="206" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="372.0" y1="206" x2="372.0" y2="182" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="372.0" y1="182" x2="468.0" y2="182" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="468.0" y1="182" x2="468.0" y2="206" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="468.0" y1="206" x2="852.0" y2="206" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="84" y1="218.0" x2="852" y2="218.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="74" y="245.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">A</text>
+<path d="M84.0,240.0 L88.0,228 L176.0,228 L180.0,240.0 L176.0,252 L88.0,252 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="132.0" y="244.5" font-size="12.5" text-anchor="middle" fill="#111111">—</text>
+<path d="M180.0,240.0 L184.0,228 L272.0,228 L276.0,240.0 L272.0,252 L184.0,252 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="228.0" y="244.5" font-size="12.5" text-anchor="middle" fill="#111111">000</text>
+<path d="M276.0,240.0 L280.0,228 L368.0,228 L372.0,240.0 L368.0,252 L280.0,252 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="324.0" y="244.5" font-size="12.5" text-anchor="middle" fill="#111111">101</text>
+<path d="M372.0,240.0 L376.0,228 L464.0,228 L468.0,240.0 L464.0,252 L376.0,252 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="420.0" y="244.5" font-size="12.5" text-anchor="middle" fill="#111111">010</text>
+<path d="M468.0,240.0 L472.0,228 L560.0,228 L564.0,240.0 L560.0,252 L472.0,252 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="516.0" y="244.5" font-size="12.5" text-anchor="middle" fill="#111111">111</text>
+<path d="M564.0,240.0 L568.0,228 L752.0,228 L756.0,240.0 L752.0,252 L568.0,252 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="660.0" y="244.5" font-size="12.5" text-anchor="middle" fill="#111111">011</text>
+<path d="M756.0,240.0 L760.0,228 L848.0,228 L852.0,240.0 L848.0,252 L760.0,252 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="804.0" y="244.5" font-size="12.5" text-anchor="middle" fill="#111111">001</text>
+<line x1="84" y1="264.0" x2="852" y2="264.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="74" y="291.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">Q</text>
+<path d="M84.0,286.0 L88.0,274 L176.0,274 L180.0,286.0 L176.0,298 L88.0,298 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="132.0" y="290.5" font-size="12.5" text-anchor="middle" fill="#111111">—</text>
+<path d="M180.0,286.0 L184.0,274 L368.0,274 L372.0,286.0 L368.0,298 L184.0,298 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="276.0" y="290.5" font-size="12.5" text-anchor="middle" fill="#111111">011</text>
+<path d="M372.0,286.0 L376.0,274 L560.0,274 L564.0,286.0 L560.0,298 L376.0,298 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="468.0" y="290.5" font-size="12.5" text-anchor="middle" fill="#111111">101</text>
+<path d="M564.0,286.0 L568.0,274 L752.0,274 L756.0,286.0 L752.0,298 L568.0,298 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="660.0" y="290.5" font-size="12.5" text-anchor="middle" fill="#111111">110</text>
+<path d="M756.0,286.0 L760.0,274 L848.0,274 L852.0,286.0 L848.0,298 L760.0,298 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="804.0" y="290.5" font-size="12.5" text-anchor="middle" fill="#111111">111</text>
+<line x1="84" y1="310.0" x2="852" y2="310.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="74" y="337.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">P</text>
+<path d="M84.0,332.0 L88.0,320 L176.0,320 L180.0,332.0 L176.0,344 L88.0,344 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="132.0" y="336.5" font-size="12.5" text-anchor="middle" fill="#111111">—</text>
+<path d="M180.0,332.0 L184.0,320 L272.0,320 L276.0,332.0 L272.0,344 L184.0,344 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="228.0" y="336.5" font-size="12.5" text-anchor="middle" fill="#111111">3</text>
+<path d="M276.0,332.0 L280.0,320 L464.0,320 L468.0,332.0 L464.0,344 L280.0,344 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="372.0" y="336.5" font-size="12.5" text-anchor="middle" fill="#111111">2</text>
+<path d="M468.0,332.0 L472.0,320 L656.0,320 L660.0,332.0 L656.0,344 L472.0,344 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="564.0" y="336.5" font-size="12.5" text-anchor="middle" fill="#111111">1</text>
+<path d="M660.0,332.0 L664.0,320 L848.0,320 L852.0,332.0 L848.0,344 L664.0,344 Z" fill="#F4F7FB" stroke="#1F2A44" stroke-width="1.6"/>
+<text x="756.0" y="336.5" font-size="12.5" text-anchor="middle" fill="#111111">0</text>
+<line x1="84" y1="356.0" x2="852" y2="356.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="74" y="383.0" font-size="15" text-anchor="end" font-weight="bold" fill="#111111">Zero</text>
+<line x1="84.0" y1="390" x2="660.0" y2="390" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="660.0" y1="390" x2="660.0" y2="366" stroke="#1F2A44" stroke-width="2.2"/>
+<line x1="660.0" y1="366" x2="852.0" y2="366" stroke="#1F2A44" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="84" y1="402.0" x2="852" y2="402.0" stroke="#E4E8EF" stroke-width="1"/>
+<text x="132.0" y="420" font-size="12" text-anchor="middle" fill="#44506A">1</text>
+<text x="228.0" y="420" font-size="12" text-anchor="middle" fill="#44506A">2</text>
+<text x="324.0" y="420" font-size="12" text-anchor="middle" fill="#44506A">3</text>
+<text x="420.0" y="420" font-size="12" text-anchor="middle" fill="#44506A">4</text>
+<text x="516.0" y="420" font-size="12" text-anchor="middle" fill="#44506A">5</text>
+<text x="612.0" y="420" font-size="12" text-anchor="middle" fill="#44506A">6</text>
+<text x="708.0" y="420" font-size="12" text-anchor="middle" fill="#44506A">7</text>
+<text x="8" y="448" font-size="12" fill="#44506A">아래 번호 = 클럭 번호(1 = 적재 · 2~7 = 단계 1~3의 add·shift) · Add_regs = S_add · Q0 · 파란 음영 = 결과 {A, Q} = 001 111</text>
+</svg>
